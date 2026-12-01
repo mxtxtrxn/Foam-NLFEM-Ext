@@ -1,0 +1,14 @@
+C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir
+C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/test.dir
+C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/edit_cache.dir
+C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/rebuild_cache.dir
+C:/Users/28026/Foam-NLFEM-Ext/build/apps/CMakeFiles/single_element_test.dir
+C:/Users/28026/Foam-NLFEM-Ext/build/apps/CMakeFiles/mesh_compression_test.dir
+C:/Users/28026/Foam-NLFEM-Ext/build/apps/CMakeFiles/snap_through_demo.dir
+C:/Users/28026/Foam-NLFEM-Ext/build/apps/CMakeFiles/test.dir
+C:/Users/28026/Foam-NLFEM-Ext/build/apps/CMakeFiles/edit_cache.dir
+C:/Users/28026/Foam-NLFEM-Ext/build/apps/CMakeFiles/rebuild_cache.dir
+C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/foam_tests.dir
+C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/test.dir
+C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/edit_cache.dir
+C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/rebuild_cache.dir

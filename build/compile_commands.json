@@ -1,0 +1,188 @@
+[
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\mesh\\node.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\mesh\\node.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/mesh/node.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/mesh/node.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\mesh\\mesh.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\mesh\\mesh.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/mesh/mesh.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/mesh/mesh.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\mesh\\mesh_generators.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\mesh\\mesh_generators.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/mesh/mesh_generators.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/mesh/mesh_generators.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\kinematics\\deformation_gradient.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\kinematics\\deformation_gradient.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/kinematics/deformation_gradient.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/kinematics/deformation_gradient.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\kinematics\\strain_measures.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\kinematics\\strain_measures.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/kinematics/strain_measures.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/kinematics/strain_measures.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\materials\\material_base.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\materials\\material_base.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/materials/material_base.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/materials/material_base.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\materials\\ogden_hyperfoam.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\materials\\ogden_hyperfoam.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/materials/ogden_hyperfoam.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/materials/ogden_hyperfoam.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\materials\\neo_hookean.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\materials\\neo_hookean.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/materials/neo_hookean.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/materials/neo_hookean.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\material_point\\uniaxial_test.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\material_point\\uniaxial_test.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/material_point/uniaxial_test.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/material_point/uniaxial_test.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\elements\\quad4.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\elements\\quad4.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/elements/quad4.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/elements/quad4.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\assembly\\assembler.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\assembly\\assembler.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/assembly/assembler.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/assembly/assembler.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\solvers\\linear_solver.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\solvers\\linear_solver.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/solvers/linear_solver.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/solvers/linear_solver.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\solvers\\newton_raphson.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\solvers\\newton_raphson.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/solvers/newton_raphson.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/solvers/newton_raphson.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\solvers\\arc_length.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\solvers\\arc_length.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/solvers/arc_length.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/solvers/arc_length.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\io\\csv_writer.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\io\\csv_writer.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/io/csv_writer.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/io/csv_writer.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\io\\vtk_writer.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\io\\vtk_writer.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/io/vtk_writer.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/io/vtk_writer.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\foam_core.dir\\src\\simulation\\problem.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\src\\simulation\\problem.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/src/simulation/problem.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/CMakeFiles/foam_core.dir/src/simulation/problem.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o apps\\CMakeFiles\\single_element_test.dir\\single_element_test.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\apps\\single_element_test.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/apps/single_element_test.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/apps/CMakeFiles/single_element_test.dir/single_element_test.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o apps\\CMakeFiles\\mesh_compression_test.dir\\mesh_compression_test.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\apps\\mesh_compression_test.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/apps/mesh_compression_test.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/apps/CMakeFiles/mesh_compression_test.dir/mesh_compression_test.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o apps\\CMakeFiles\\snap_through_demo.dir\\snap_through_demo.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\apps\\snap_through_demo.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/apps/snap_through_demo.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/apps/CMakeFiles/snap_through_demo.dir/snap_through_demo.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/external/doctest -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o tests\\CMakeFiles\\foam_tests.dir\\test_main.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\tests\\test_main.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/tests/test_main.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/foam_tests.dir/test_main.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/external/doctest -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o tests\\CMakeFiles\\foam_tests.dir\\test_mesh.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\tests\\test_mesh.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/tests/test_mesh.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/foam_tests.dir/test_mesh.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/external/doctest -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o tests\\CMakeFiles\\foam_tests.dir\\test_kinematics.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\tests\\test_kinematics.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/tests/test_kinematics.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/foam_tests.dir/test_kinematics.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/external/doctest -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o tests\\CMakeFiles\\foam_tests.dir\\test_materials.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\tests\\test_materials.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/tests/test_materials.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/foam_tests.dir/test_materials.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/external/doctest -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o tests\\CMakeFiles\\foam_tests.dir\\test_solvers.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\tests\\test_solvers.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/tests/test_solvers.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/foam_tests.dir/test_solvers.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/external/doctest -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o tests\\CMakeFiles\\foam_tests.dir\\test_io.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\tests\\test_io.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/tests/test_io.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/foam_tests.dir/test_io.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/external/doctest -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o tests\\CMakeFiles\\foam_tests.dir\\test_uniaxial.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\tests\\test_uniaxial.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/tests/test_uniaxial.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/foam_tests.dir/test_uniaxial.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/external/doctest -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o tests\\CMakeFiles\\foam_tests.dir\\test_quad4.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\tests\\test_quad4.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/tests/test_quad4.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/foam_tests.dir/test_quad4.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/external/doctest -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o tests\\CMakeFiles\\foam_tests.dir\\test_assembler.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\tests\\test_assembler.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/tests/test_assembler.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/foam_tests.dir/test_assembler.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/external/doctest -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o tests\\CMakeFiles\\foam_tests.dir\\test_problem.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\tests\\test_problem.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/tests/test_problem.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/foam_tests.dir/test_problem.cpp.obj"
+},
+{
+  "directory": "C:/Users/28026/Foam-NLFEM-Ext/build",
+  "command": "C:\\Users\\28026\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin\\c++.exe -IC:/Users/28026/Foam-NLFEM-Ext/external/doctest -IC:/Users/28026/Foam-NLFEM-Ext/include -isystem C:/Users/28026/Foam-NLFEM-Ext/external/eigen -O3 -DNDEBUG -std=gnu++17 -o tests\\CMakeFiles\\foam_tests.dir\\test_arc_length.cpp.obj -c C:\\Users\\28026\\Foam-NLFEM-Ext\\tests\\test_arc_length.cpp",
+  "file": "C:/Users/28026/Foam-NLFEM-Ext/tests/test_arc_length.cpp",
+  "output": "C:/Users/28026/Foam-NLFEM-Ext/build/tests/CMakeFiles/foam_tests.dir/test_arc_length.cpp.obj"
+}
+]
