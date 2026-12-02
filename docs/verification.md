@@ -1,8 +1,15 @@
 # Verification criteria
 
 This file lists what "done" means for the extension. Tolerances marked
-*proposed* are fixed in M1-M7 and then frozen in the test that enforces them;
-they are not promises made in advance.
+*proposed* are fixed in the milestone that implements them (M1-M3 in cycle 1,
+M4-M8 later) and then frozen in the test that enforces them; they are not
+promises made in advance.
+
+## Cycle 1 acceptance
+
+Cycle 1 is four sessions and about eight hours. It is accepted when the
+baseline suite is green on the target desktop and V1-V9 pass. V10-V14 belong
+to the later milestones and are not part of this cycle's checkable target.
 
 ## Reference policy
 

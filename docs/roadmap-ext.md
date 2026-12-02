@@ -1,9 +1,23 @@
 # Extension roadmap
 
 This document defines the scope of `Foam-NLFEM-Ext`. It is a plan, not a
-report: none of the milestones below are implemented yet. Each milestone is
-done only when its acceptance criteria in
+report: none of the extension milestones are implemented yet. Each milestone
+is done only when its acceptance criteria in
 [`verification.md`](verification.md) pass and the whole suite is green.
+
+## Cycles
+
+The work is timeboxed, so the plan separates what is being done now from what
+comes later.
+
+| Cycle | Milestones | Sessions | Content |
+| --- | --- | --- | --- |
+| 1 | M0-M3 | 4 | baseline, 3D elements, locking and Cook's membrane, softening and arc length |
+| Later | M4-M8 | not scheduled | modal analysis, mesher, report page, cost, close-out |
+
+Cycle 1 is budgeted at about eight hours. It delivers the hard core and
+nothing else. The later milestones stay documented so that the scope does not
+drift, but they are not attempted in this cycle.
 
 ## Scope
 
@@ -61,7 +75,10 @@ Exit criteria: V1-V4 in [`verification.md`](verification.md).
 Deliverables:
 
 - One consistent mixed or assumed-field formulation: F-bar or Q1P0, chosen by
-  a short written comparison and implemented for Hex8.
+  a short written comparison and implemented for Hex8. For the cycle-1
+  timebox, F-bar is the default: it keeps the displacement-only element and
+  avoids static condensation. Q1P0 remains the documented alternative if
+  F-bar fails the locking study.
 - A locking study on a block in confined compression as the Poisson ratio
   approaches 0.5.
 - Cook's membrane benchmark in 3D or plane strain, against a cited published
@@ -81,10 +98,17 @@ Deliverables:
 - A foam case that actually softens. The current illustrative parameters do
   not produce a negative tangent (documented in the base roadmap), so this
   milestone needs either a softening material law or a geometry that buckles.
-  The choice must be justified, not tuned until a pretty curve appears.
+  The mechanism is chosen and written down before implementation, with the
+  reason it produces a limit point; it is not tuned until a pretty curve
+  appears.
 - Regression tests against the base S-curve.
 
 Exit criteria: V8, V9.
+
+## Later milestones (after cycle 1)
+
+The milestones below are documented but not scheduled. They are not part of
+the cycle-1 submission and no claim in the submission depends on them.
 
 ### M4 - Modal analysis
 
@@ -146,14 +170,14 @@ Exit criterion: full suite and report green on a clean checkout.
 
 | Session | Work |
 | --- | --- |
-| 1 | M0 on the target desktop: build, test, fix platform issues, freeze output formats |
+| 1 | Baseline on the target desktop: clean clone, build, `ctest`, freeze output formats |
 | 2 | M1: Hex8 and Tet4, structured 3D meshes, patch tests |
-| 3 | M2: F-bar/Q1P0, locking study, Cook's membrane |
-| 4 | M3: adaptive arc-length, limit-point detection, softening case |
-| 5 | M4: mass matrix, modal solver, beam benchmarks |
-| 6 | M5 and M6: mesher and report page |
-| 7 | M7: iterative solver, 250k DOF, determinism |
-| 8 | M8: robustness, documentation, final report |
+| 3 | M2: F-bar, locking study toward `nu = 0.5`, Cook's membrane |
+| 4 | M3: softening mechanism, adaptive arc-length, limit-point crossing |
+
+These four sessions are cycle 1. When they close, the order for the later
+work is M4 modal analysis, M5 mesher, M6 report page, M7 cost and determinism,
+M8 close-out.
 
 The plan is a default. Milestones may be reordered if a dependency forces it,
 but the acceptance criteria do not move.
@@ -162,6 +186,7 @@ but the acceptance criteria do not move.
 
 | Risk | Mitigation |
 | --- | --- |
+| Cycle 1 is over-scoped for eight hours | Four sessions are fixed; M4-M8 are explicitly out of scope until cycle 1 closes |
 | Volumetric locking is misdiagnosed as a solver bug | Separate the locking study from the solver; compare against a mixed reference on a coarse mesh |
 | No real softening in the foam model | Choose a material or geometry with a documented mechanism; do not tune parameters to fake a limit point |
 | Sparse direct solver exhausts memory in 3D | Benchmark early; keep an iterative path in M7 |

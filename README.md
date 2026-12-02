@@ -48,10 +48,12 @@ solutions and published benchmarks.**
 | Part | State |
 | --- | --- |
 | Base workbench (material point, Quad4, assembly, Newton, arc-length) | Validated: 42 doctest cases, 1,480 assertions, 0 failures |
-| 3D elements, near-incompressibility, modal analysis, mesher, viewer | Planned, not implemented |
+| Cycle 1: Hex8/Tet4, F-bar, locking study, Cook's membrane, softening case | Planned, not implemented |
+| Later: modal analysis, mesher, report page, 250k DOF case | Planned, not scheduled |
 
-The baseline is reproduced with `ctest`. The extension milestones are in
-[`docs/roadmap-ext.md`](docs/roadmap-ext.md); the acceptance criteria are in
+The baseline is reproduced with `ctest`. Cycle 1 is four sessions and about
+eight hours; the milestones are in [`docs/roadmap-ext.md`](docs/roadmap-ext.md)
+and the acceptance criteria are in
 [`docs/verification.md`](docs/verification.md).
 
 ## Build and run
@@ -120,21 +122,22 @@ own.
 
 ## Roadmap
 
-| Milestone | Deliverable |
-| --- | --- |
-| M1 | Hex8 and Tet4 elements, structured 3D mesh generator, 3D patch tests |
-| M2 | F-bar or Q1P0 formulation, locking study, Cook's membrane |
-| M3 | Adaptive arc-length, limit-point detection, foam case with real softening |
-| M4 | Modal solver and beam/plate benchmarks |
-| M5 | Voxel/octree tetrahedral mesher with boundary tagging and quality metrics |
-| M6 | Static browser report: mesh, fields, convergence history, load-displacement curves |
-| M7 | Iterative solver, memory and determinism targets on 250k DOF |
-| M8 | Robustness, documentation, final verification report |
+| Cycle | Milestone | Deliverable |
+| --- | --- | --- |
+| 1 | M1 | Hex8 and Tet4 elements, structured 3D mesh generator, 3D patch tests |
+| 1 | M2 | F-bar formulation, locking study, Cook's membrane |
+| 1 | M3 | Adaptive arc-length, limit-point detection, foam case with real softening |
+| later | M4 | Modal solver and beam/plate benchmarks |
+| later | M5 | Voxel/octree tetrahedral mesher with boundary tagging and quality metrics |
+| later | M6 | Static browser report: mesh, fields, convergence history, load-displacement curves |
+| later | M7 | Iterative solver, memory and determinism targets on 250k DOF |
+| later | M8 | Robustness, documentation, final verification report |
 
-The proposed target of one million unknowns in two minutes is **not**
-promised. On four cores with a sparse direct solver it is not realistic; it
-would require an iterative solver and an early benchmark. M7 states the
-number that is actually measured.
+Cycle 1 is baseline plus M1-M3. The later milestones are documented but not
+attempted in this cycle. The proposed target of one million unknowns in two
+minutes is **not** promised. On four cores with a sparse direct solver it is
+not realistic; it would require an iterative solver and an early benchmark.
+The later cost milestone states the number that is actually measured.
 
 ## Verification policy
 
