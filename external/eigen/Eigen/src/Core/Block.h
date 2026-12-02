@@ -417,7 +417,7 @@ class BlockImpl_dense<XprType,BlockRows,BlockCols, InnerPanel,true>
   #endif
 
     #ifndef EIGEN_PARSED_BY_DOXYGEN
-    /** \internal used by allowAligned() */
+    /** \internal helper for allowAligned() */
     EIGEN_DEVICE_FUNC EIGEN_STRONG_INLINE
     BlockImpl_dense(XprType& xpr, const Scalar* data, Index blockRows, Index blockCols)
       : Base(data, blockRows, blockCols), m_xpr(xpr)

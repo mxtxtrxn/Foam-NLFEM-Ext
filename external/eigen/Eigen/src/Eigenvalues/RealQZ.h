@@ -359,7 +359,7 @@ namespace Eigen {
       }
     }
 
-  /** \internal use zero in T(z,z) to zero S(l,l-1), working in block f..l */
+  /** \internal Usage: set zero in T(z,z) to zero S(l,l-1), working in block f..l */
   template<typename MatrixType>
     inline void RealQZ<MatrixType>::pushDownZero(Index z, Index f, Index l)
     {

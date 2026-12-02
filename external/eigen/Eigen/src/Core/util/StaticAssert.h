@@ -214,7 +214,7 @@
                           YOU_CANNOT_MIX_ARRAYS_AND_MATRICES)
 
 // Check that a cost value is positive, and that is stay within a reasonable range
-// TODO this check could be enabled for internal debugging only
+// TODO this check could be enabled during development
 #define EIGEN_INTERNAL_CHECK_COST_VALUE(C) \
       EIGEN_STATIC_ASSERT((C)>=0 && (C)<=HugeCost*HugeCost, EIGEN_INTERNAL_ERROR_PLEASE_FILE_A_BUG_REPORT__INVALID_COST_VALUE);
 

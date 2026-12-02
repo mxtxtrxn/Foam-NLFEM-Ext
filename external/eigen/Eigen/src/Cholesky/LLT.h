@@ -498,7 +498,7 @@ void LLT<_MatrixType,_UpLo>::_solve_impl_transposed(const RhsType &rhs, DstType 
 }
 #endif
 
-/** \internal use x = llt_object.solve(x);
+/** \internal Usage: x = llt_object.solve(x);
   *
   * This is the \em in-place version of solve().
   *
