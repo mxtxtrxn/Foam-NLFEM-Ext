@@ -17,7 +17,7 @@ mkdir -p results
   ./apps/single_element_test | tee ../results/single_element.log
   ./apps/mesh_compression_test | tee ../results/mesh_compression.log
   ./apps/snap_through_demo | tee ../results/snap_through.log
-  cp -f foam_*_curve.csv ../results/ 2>/dev/null || true
+  cp -f ./*_curve.csv ../results/ 2>/dev/null || true
 )
 
 printf 'Verification finished. Logs and curves are in results/.\n'
