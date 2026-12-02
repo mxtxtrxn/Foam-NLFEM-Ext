@@ -1,9 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"C:/Users/28026/Foam-NLFEM-Ext/build/cmake_install.cmake",
-		"C:/Users/28026/Foam-NLFEM-Ext/build/apps/cmake_install.cmake",
-		"C:/Users/28026/Foam-NLFEM-Ext/build/tests/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
